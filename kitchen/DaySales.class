@@ -1,0 +1,24 @@
+
+package kitchen.model;
+
+public class DaySales {
+   private int billCount;
+   private int total;
+
+   public DaySales() {
+   }
+
+   public synchronized int issueBill(int var1) {
+      ++this.billCount;
+      this.total += var1;
+      return this.billCount;
+   }
+
+   public synchronized int getBillCount() {
+      return this.billCount;
+   }
+
+   public synchronized int getTotal() {
+      return this.total;
+   }
+}
